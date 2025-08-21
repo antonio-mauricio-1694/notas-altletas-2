@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dados do Atleta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>Cadastro de Atleta</h1>
+
+    <form id="form-atleta">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" required>
+
+        <label for="peso">Peso (kg):</label>
+        <input type="number" id="peso" step="0.1" required>
+
+        <label for="altura">Altura (m):</label>
+        <input type="number" id="altura" step="0.01" required>
+
+        <label for="notas">Notas (separadas por vírgula):</label>
+        <input type="text" id="notas" placeholder="Ex: 10,9.5,8,7">
+
+        <button type="submit">Calcular</button>
+    </form>
+
+    <div id="resultado" class="resultado">
+        <!-- Resultado aparecerá aqui -->
+    </div>
+</div>
+
+<script src="dados-atletas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
